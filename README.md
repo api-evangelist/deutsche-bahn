@@ -12,7 +12,7 @@
 > public can reach with a browser and no credentials — the company's own website, developer portal
 > and documentation, the specifications it publishes for public use (OpenAPI, AsyncAPI, JSON Schema,
 > `apis.json`, `llms.txt` and similar), its public repositories, and its public status, pricing and
-> changelog pages. **Nothing here is obtained by breaching a system, defeating an access control, or
+> changelog pages. **Nothing here is obtained by breaching a system, defeating any access control, or
 > using credentials of any kind.**
 >
 > **The rating is an independent assessment.** The Kin Score and Agent Readiness rating are
